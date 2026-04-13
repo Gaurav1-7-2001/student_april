@@ -1,6 +1,10 @@
 const mongoose =require('mongoose');
+require('dotenv').config();
 
-mongoose.connect('mongodb://localhost:27017/student_april');
+// const mongodb_url=process.env.MONGODB_LOCAL
+const mongodb_url=process.env.MONGODB
+
+mongoose.connect(mongodb_url);
 
 const db=mongoose.connection;
 
